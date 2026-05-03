@@ -153,7 +153,7 @@
     "redux-form": "^6.8.0",
     "redux-thunk": "^2.2.0",
     "uid-safe": "^2.1.4",
-    "uuid": "^3.0.1",
+    "uuid": "^14.0.0",
     "whatwg-fetch": "^2.0.3",
     "xlsx": "^0.10.6"
   }
